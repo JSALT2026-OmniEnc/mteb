@@ -40,6 +40,10 @@ from .scandi_sent_classification import ScandiSentClassification
 from .sib200_classification import SIB200Classification, SIB200ClassificationV2
 from .sibfleurs import SIBFLEURSMultilingualClassification
 from .south_african_lang_classification import SouthAfricanLangClassification
+from .speech_massive_mseb import (
+    SpeechMassiveGenderClassification,
+    SpeechMassiveIntentClassification,
+)
 from .swiss_judgement_classification import SwissJudgementClassification
 from .turkic_classification import TurkicClassification
 from .tweet_sentiment_classification import TweetSentimentClassification
@@ -91,4 +95,6 @@ __all__ = [
     "TweetSentimentClassification",
     "VoxPopuliGenderID",
     "VoxPopuliLanguageID",
+    "SpeechMassiveIntentClassification",
+    "SpeechMassiveGenderClassification",
 ]
