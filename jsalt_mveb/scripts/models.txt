@@ -1,0 +1,33 @@
+# MVEB run list. Columns are TAB-separated: <model>	<benchmark>	<env>
+# benchmark: MVEB(beta)=audio-visual 23 tasks | MVEB(text, video)=no-audio | MVEB(video)=video-only
+# env: mveb-base (default) | mveb-omnivinci (OmniVinci only)
+#
+# ---- Milestone 1: validation subset (uncomment to run first) ----
+# microsoft/xclip-base-patch16	MVEB(video)	mveb-base
+# Haon-Chen/e5-omni-3B	MVEB(beta)	mveb-base
+#
+# ---- Full set: omni MLLM embedders (audio-visual) ----
+Qwen/Qwen3-VL-Embedding-2B	MVEB(beta)	mveb-base
+Qwen/Qwen3-VL-Embedding-8B	MVEB(beta)	mveb-base
+Haon-Chen/e5-omni-3B	MVEB(beta)	mveb-base
+Haon-Chen/e5-omni-7B	MVEB(beta)	mveb-base
+VLM2Vec/VLM2Vec-V2.0	MVEB(beta)	mveb-base
+zhibinlan/UME-R1-2B	MVEB(beta)	mveb-base
+zhibinlan/UME-R1-7B	MVEB(beta)	mveb-base
+LCO-Embedding/LCO-Embedding-Omni-3B	MVEB(beta)	mveb-base
+LCO-Embedding/LCO-Embedding-Omni-7B	MVEB(beta)	mveb-base
+BidirLM/BidirLM-Omni-2.5B-Embedding	MVEB(beta)	mveb-base
+nvidia/omni-embed-nemotron-3b	MVEB(beta)	mveb-base
+Tevatron/OmniEmbed-v0.1	MVEB(beta)	mveb-base
+jinaai/jina-embeddings-v5-omni-small	MVEB(beta)	mveb-base
+#
+# ---- Multimodal binding ----
+facebook/pe-av-large	MVEB(beta)	mveb-base
+encord-team/ebind-full	MVEB(beta)	mveb-base
+#
+# ---- Video-only / CLIP-style (video-only benchmark) ----
+facebook/vjepa2-vitg-fpc64-384	MVEB(video)	mveb-base
+microsoft/xclip-large-patch14	MVEB(video)	mveb-base
+#
+# ---- Isolated env (transformers==4.46) ----
+nvidia/omnivinci	MVEB(beta)	mveb-omnivinci
